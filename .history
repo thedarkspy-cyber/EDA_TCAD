@@ -1,0 +1,242 @@
+16:47:21 Sep 07 2026 <kushagra> submitted to the batch system
+16:47:22 Sep 07 2026     job 1 <sde> started on host 'cdsl31.cdsl.iitbbs.ac.in': "sde -e -l n1_dvs.cmd"
+16:47:29 Sep 07 2026 +++ job 1 <sde> done: exit(0)
+16:47:31 Sep 07 2026 <kushagra> done (10 sec)
+16:47:39 Sep 07 2026 <kushagra> submitted to the batch system
+16:47:40 Sep 07 2026     job 2 <sdevice> started on host 'cdsl31.cdsl.iitbbs.ac.in': "sdevice --max_threads 4  pp2_des.cmd"
+16:47:47 Sep 07 2026 --- job 2 <sdevice> exited abnormally: exit()
+16:47:50 Sep 07 2026 <kushagra> failed
+16:55:41 Sep 07 2026 <kushagra> submitted to the batch system
+16:55:42 Sep 07 2026     job 4 <sdevice> started on host 'cdsl31.cdsl.iitbbs.ac.in': "sdevice --max_threads 4  pp4_des.cmd"
+16:55:47 Sep 07 2026 --- job 4 <sdevice> exited abnormally: exit()
+16:55:49 Sep 07 2026 <kushagra> failed
+16:57:10 Sep 07 2026 <kushagra> submitted to the batch system
+16:57:12 Sep 07 2026     job 4 <sdevice> started on host 'cdsl31.cdsl.iitbbs.ac.in': "sdevice --max_threads 4  pp4_des.cmd"
+16:57:16 Sep 07 2026 --- job 4 <sdevice> exited abnormally: exit()
+16:57:18 Sep 07 2026 <kushagra> failed
+16:57:52 Sep 07 2026 <kushagra> submitted to the batch system
+16:57:53 Sep 07 2026     job 1 <sde> started on host 'cdsl31.cdsl.iitbbs.ac.in': "sde -e -l n1_dvs.cmd"
+16:57:57 Sep 07 2026 +++ job 1 <sde> done: exit(0)
+16:58:00 Sep 07 2026 <kushagra> done (8 sec)
+16:58:10 Sep 07 2026 <kushagra> submitted to the batch system
+16:58:11 Sep 07 2026     job 4 <sdevice> started on host 'cdsl31.cdsl.iitbbs.ac.in': "sdevice --max_threads 4  pp4_des.cmd"
+16:58:15 Sep 07 2026 --- job 4 <sdevice> exited abnormally: exit()
+16:58:18 Sep 07 2026 <kushagra> failed
+16:59:52 Sep 07 2026 <kushagra> submitted to the batch system
+16:59:53 Sep 07 2026     job 4 <sdevice> started on host 'cdsl31.cdsl.iitbbs.ac.in': "sdevice --max_threads 4  pp4_des.cmd"
+16:59:58 Sep 07 2026 +++ job 4 <sdevice> done: exit(0)
+17:00:00 Sep 07 2026 <kushagra> done (8 sec)
+17:07:22 Sep 07 2026 <kushagra> submitted to the batch system
+17:07:22 Sep 07 2026     job 1 <sde> started on host 'cdsl31.cdsl.iitbbs.ac.in': "sde -e -l n1_dvs.cmd"
+17:07:27 Sep 07 2026 +++ job 1 <sde> done: exit(0)
+17:07:30 Sep 07 2026 <kushagra> done (8 sec)
+17:07:46 Sep 07 2026 <kushagra> submitted to the batch system
+17:07:47 Sep 07 2026     job 2 <sdevice> started on host 'cdsl31.cdsl.iitbbs.ac.in': "sdevice --max_threads 4  pp2_des.cmd"
+17:08:33 Sep 07 2026 +++ job 2 <sdevice> done: exit(0)
+17:08:36 Sep 07 2026 <kushagra> done (50 sec)
+17:11:11 Sep 07 2026 <kushagra> submitted to the batch system
+17:11:12 Sep 07 2026     job 1 <sde> started on host 'cdsl31.cdsl.iitbbs.ac.in': "sde -e -l n1_dvs.cmd"
+17:11:16 Sep 07 2026 +++ job 1 <sde> done: exit(0)
+17:11:19 Sep 07 2026 <kushagra> done (8 sec)
+17:11:29 Sep 07 2026 <kushagra> submitted to the batch system
+17:11:30 Sep 07 2026     job 2 <sdevice> started on host 'cdsl31.cdsl.iitbbs.ac.in': "sdevice --max_threads 4  pp2_des.cmd"
+17:12:17 Sep 07 2026 +++ job 2 <sdevice> done: exit(0)
+17:12:19 Sep 07 2026 <kushagra> done (50 sec)
+17:12:49 Sep 07 2026 <kushagra> submitted to the batch system
+17:12:50 Sep 07 2026     job 1 <sde> started on host 'cdsl31.cdsl.iitbbs.ac.in': "sde -e -l n1_dvs.cmd"
+17:12:56 Sep 07 2026 +++ job 1 <sde> done: exit(0)
+17:12:59 Sep 07 2026 <kushagra> done (10 sec)
+17:13:18 Sep 07 2026 <kushagra> submitted to the batch system
+17:13:20 Sep 07 2026     job 2 <sdevice> started on host 'cdsl31.cdsl.iitbbs.ac.in': "sdevice --max_threads 4  pp2_des.cmd"
+17:13:32 Sep 07 2026 --- job 2 <sdevice> exited abnormally: exit()
+17:13:34 Sep 07 2026 <kushagra> failed
+17:14:04 Sep 07 2026 <kushagra> submitted to the batch system
+17:14:05 Sep 07 2026     job 2 <sdevice> started on host 'cdsl31.cdsl.iitbbs.ac.in': "sdevice --max_threads 4  pp2_des.cmd"
+17:15:01 Sep 07 2026 +++ job 2 <sdevice> done: exit(0)
+17:15:03 Sep 07 2026 <kushagra> done (59 sec)
+17:17:33 Sep 07 2026 <kushagra> submitted to the batch system
+17:17:34 Sep 07 2026     job 1 <sde> started on host 'cdsl31.cdsl.iitbbs.ac.in': "sde -e -l n1_dvs.cmd"
+17:17:38 Sep 07 2026 +++ job 1 <sde> done: exit(0)
+17:17:41 Sep 07 2026 <kushagra> done (8 sec)
+17:18:02 Sep 07 2026 <kushagra> submitted to the batch system
+17:18:03 Sep 07 2026     job 2 <sdevice> started on host 'cdsl31.cdsl.iitbbs.ac.in': "sdevice --max_threads 4  pp2_des.cmd"
+17:18:50 Sep 07 2026 +++ job 2 <sdevice> done: exit(0)
+17:18:53 Sep 07 2026 <kushagra> done (51 sec)
+17:19:20 Sep 07 2026 <kushagra> submitted to the batch system
+17:19:21 Sep 07 2026     job 1 <sde> started on host 'cdsl31.cdsl.iitbbs.ac.in': "sde -e -l n1_dvs.cmd"
+17:19:26 Sep 07 2026 +++ job 1 <sde> done: exit(0)
+17:19:28 Sep 07 2026 <kushagra> done (8 sec)
+17:19:36 Sep 07 2026 <kushagra> submitted to the batch system
+17:19:37 Sep 07 2026 <kushagra> done (1 sec)
+17:19:54 Sep 07 2026 <kushagra> submitted to the batch system
+17:19:55 Sep 07 2026     job 2 <sdevice> started on host 'cdsl31.cdsl.iitbbs.ac.in': "sdevice --max_threads 4  pp2_des.cmd"
+17:20:42 Sep 07 2026 +++ job 2 <sdevice> done: exit(0)
+17:20:44 Sep 07 2026 <kushagra> done (50 sec)
+17:21:42 Sep 07 2026 <kushagra> submitted to the batch system
+17:21:43 Sep 07 2026     job 1 <sde> started on host 'cdsl31.cdsl.iitbbs.ac.in': "sde -e -l n1_dvs.cmd"
+17:21:47 Sep 07 2026 +++ job 1 <sde> done: exit(0)
+17:21:50 Sep 07 2026 <kushagra> done (8 sec)
+17:21:54 Sep 07 2026 <kushagra> submitted to the batch system
+17:21:56 Sep 07 2026     job 2 <sdevice> started on host 'cdsl31.cdsl.iitbbs.ac.in': "sdevice --max_threads 4  pp2_des.cmd"
+17:22:51 Sep 07 2026 +++ job 2 <sdevice> done: exit(0)
+17:22:53 Sep 07 2026 <kushagra> done (59 sec)
+17:25:19 Sep 07 2026 <kushagra> submitted to the batch system
+17:25:20 Sep 07 2026     job 2 <sdevice> started on host 'cdsl31.cdsl.iitbbs.ac.in': "sdevice --max_threads 4  pp2_des.cmd"
+17:26:05 Sep 07 2026 +++ job 2 <sdevice> done: exit(0)
+17:26:07 Sep 07 2026 <kushagra> done (48 sec)
+17:26:52 Sep 07 2026 <kushagra> submitted to the batch system
+17:26:53 Sep 07 2026     job 2 <sdevice> started on host 'cdsl31.cdsl.iitbbs.ac.in': "sdevice --max_threads 4  pp2_des.cmd"
+17:27:43 Sep 07 2026 +++ job 2 <sdevice> done: exit(0)
+17:27:45 Sep 07 2026 <kushagra> done (53 sec)
+17:32:38 Sep 07 2026 <kushagra> submitted to the batch system
+17:32:40 Sep 07 2026     job 5 <sdevice> started on host 'cdsl31.cdsl.iitbbs.ac.in': "sdevice --max_threads 4  pp5_des.cmd"
+17:33:02 Sep 07 2026 <kushagra> done (24 sec)
+17:33:35 Sep 07 2026 <kushagra> submitted to the batch system
+17:33:37 Sep 07 2026     job 5 <sdevice> started on host 'cdsl31.cdsl.iitbbs.ac.in': "sdevice pp5_des.cmd"
+17:34:42 Sep 07 2026 +++ job 5 <sdevice> done: exit(0)
+17:34:43 Sep 07 2026     job 7 <sdevice> started on host 'cdsl31.cdsl.iitbbs.ac.in': "sdevice pp7_des.cmd"
+17:35:47 Sep 07 2026 +++ job 7 <sdevice> done: exit(0)
+17:35:48 Sep 07 2026     job 11 <sdevice> started on host 'cdsl31.cdsl.iitbbs.ac.in': "sdevice pp11_des.cmd"
+17:35:55 Sep 07 2026 --- job 11 <sdevice> exited abnormally: exit()
+17:35:56 Sep 07 2026     job 15 <sdevice> started on host 'cdsl31.cdsl.iitbbs.ac.in': "sdevice --max_threads 4  pp15_des.cmd"
+17:36:56 Sep 07 2026 +++ job 15 <sdevice> done: exit(0)
+17:36:58 Sep 07 2026 <kushagra> failed
+17:37:13 Sep 07 2026 <kushagra> submitted to the batch system
+17:37:14 Sep 07 2026     job 11 <sdevice> started on host 'cdsl31.cdsl.iitbbs.ac.in': "sdevice --max_threads 4  pp11_des.cmd"
+17:37:21 Sep 07 2026 --- job 11 <sdevice> exited abnormally: exit()
+17:37:23 Sep 07 2026 <kushagra> failed
+17:40:31 Sep 07 2026 <kushagra> submitted to the batch system
+17:40:32 Sep 07 2026     job 2 <sdevice> started on host 'cdsl31.cdsl.iitbbs.ac.in': "sdevice --max_threads 4  pp2_des.cmd"
+17:41:02 Sep 07 2026 <kushagra> done (31 sec)
+17:41:03 Sep 07 2026 <kushagra> submitted to the batch system
+17:41:05 Sep 07 2026     job 2 <sdevice> started on host 'cdsl31.cdsl.iitbbs.ac.in': "sdevice --max_threads 4  pp2_des.cmd"
+17:41:52 Sep 07 2026 +++ job 2 <sdevice> done: exit(0)
+17:41:54 Sep 07 2026 <kushagra> done (51 sec)
+17:42:32 Sep 07 2026 <kushagra> submitted to the batch system
+17:42:33 Sep 07 2026     job 2 <sdevice> started on host 'cdsl31.cdsl.iitbbs.ac.in': "sdevice --max_threads 4  pp2_des.cmd"
+17:43:18 Sep 07 2026 +++ job 2 <sdevice> done: exit(0)
+17:43:20 Sep 07 2026 <kushagra> done (48 sec)
+17:47:55 Sep 07 2026 <kushagra> submitted to the batch system
+17:47:55 Sep 07 2026 <kushagra> failed: nok
+17:48:12 Sep 07 2026 <kushagra> submitted to the batch system
+17:48:12 Sep 07 2026 <kushagra> failed: nok
+17:50:14 Sep 07 2026 <kushagra> submitted to the batch system
+17:50:15 Sep 07 2026     job 19 <sdevice> started on host 'cdsl31.cdsl.iitbbs.ac.in': "sdevice --max_threads 4  pp19_des.cmd"
+17:50:18 Sep 07 2026 --- job 19 <sdevice> exited abnormally: exit()
+17:50:20 Sep 07 2026 <kushagra> failed
+17:52:08 Sep 07 2026 <kushagra> submitted to the batch system
+17:52:09 Sep 07 2026     job 19 <sdevice> started on host 'cdsl31.cdsl.iitbbs.ac.in': "sdevice --max_threads 4  pp19_des.cmd"
+17:56:13 Sep 07 2026 +++ job 19 <sdevice> done: exit(0)
+17:56:15 Sep 07 2026 <kushagra> done (247 sec)
+18:03:05 Sep 07 2026 <kushagra> submitted to the batch system
+18:03:06 Sep 07 2026     job 19 <sdevice> started on host 'cdsl31.cdsl.iitbbs.ac.in': "sdevice --max_threads 4  pp19_des.cmd"
+18:03:11 Sep 07 2026 --- job 19 <sdevice> exited abnormally: exit()
+18:03:13 Sep 07 2026 <kushagra> failed
+18:03:31 Sep 07 2026 <kushagra> submitted to the batch system
+18:03:32 Sep 07 2026     job 1 <sde> started on host 'cdsl31.cdsl.iitbbs.ac.in': "sde -e -l n1_dvs.cmd"
+18:03:47 Sep 07 2026 +++ job 1 <sde> done: exit(0)
+18:03:50 Sep 07 2026 <kushagra> done (19 sec)
+18:03:55 Sep 07 2026 <kushagra> submitted to the batch system
+18:03:58 Sep 07 2026     job 19 <sdevice> started on host 'cdsl31.cdsl.iitbbs.ac.in': "sdevice pp19_des.cmd"
+18:04:26 Sep 07 2026 +++ job 19 <sdevice> done: exit(0)
+18:04:27 Sep 07 2026     job 11 <sdevice> started on host 'cdsl31.cdsl.iitbbs.ac.in': "sdevice pp11_des.cmd"
+18:04:55 Sep 07 2026     job 8 <sdevice> started on host 'cdsl31.cdsl.iitbbs.ac.in': "sdevice pp8_des.cmd"
+18:05:01 Sep 07 2026 +++ job 8 <sdevice> done: exit(0)
+18:05:02 Sep 07 2026     job 12 <sdevice> started on host 'cdsl31.cdsl.iitbbs.ac.in': "sdevice pp12_des.cmd"
+18:05:07 Sep 07 2026 +++ job 12 <sdevice> done: exit(0)
+18:05:08 Sep 07 2026     job 16 <sdevice> started on host 'cdsl31.cdsl.iitbbs.ac.in': "sdevice pp16_des.cmd"
+18:05:13 Sep 07 2026 +++ job 16 <sdevice> done: exit(0)
+18:05:14 Sep 07 2026     job 10 <sdevice> started on host 'cdsl31.cdsl.iitbbs.ac.in': "sdevice pp10_des.cmd"
+18:05:21 Sep 07 2026     job 19 <sdevice> started on host 'cdsl31.cdsl.iitbbs.ac.in': "sdevice --max_threads 4  pp19_des.cmd"
+18:05:49 Sep 07 2026 +++ job 19 <sdevice> done: exit(0)
+18:05:51 Sep 07 2026 <kushagra> done (116 sec)
+18:07:59 Sep 07 2026 <kushagra> submitted to the batch system
+18:08:00 Sep 07 2026     job 1 <sde> started on host 'cdsl31.cdsl.iitbbs.ac.in': "sde -e -l n1_dvs.cmd"
+18:08:04 Sep 07 2026 +++ job 1 <sde> done: exit(0)
+18:08:07 Sep 07 2026 <kushagra> done (8 sec)
+18:10:02 Sep 07 2026 <kushagra> submitted to the batch system
+18:10:04 Sep 07 2026     job 2 <sdevice> started on host 'cdsl31.cdsl.iitbbs.ac.in': "sdevice pp2_des.cmd"
+18:10:45 Sep 07 2026 +++ job 2 <sdevice> done: exit(0)
+18:10:46 Sep 07 2026     job 10 <sdevice> started on host 'cdsl31.cdsl.iitbbs.ac.in': "sdevice --max_threads 4  pp10_des.cmd"
+18:10:48 Sep 07 2026 --- job 10 <sdevice> exited abnormally: exit()
+18:10:51 Sep 07 2026 <kushagra> failed
+18:15:35 Sep 07 2026 <kushagra> submitted to the batch system
+18:15:37 Sep 07 2026     job 10 <sdevice> started on host 'cdsl31.cdsl.iitbbs.ac.in': "sdevice --max_threads 4  pp10_des.cmd"
+18:15:39 Sep 07 2026 --- job 10 <sdevice> exited abnormally: exit()
+18:15:41 Sep 07 2026 <kushagra> failed
+18:16:17 Sep 07 2026 <kushagra> submitted to the batch system
+18:16:19 Sep 07 2026     job 10 <sdevice> started on host 'cdsl31.cdsl.iitbbs.ac.in': "sdevice --max_threads 4  pp10_des.cmd"
+18:16:21 Sep 07 2026 --- job 10 <sdevice> exited abnormally: exit()
+18:16:23 Sep 07 2026 <kushagra> failed
+18:19:12 Sep 07 2026 <kushagra> submitted to the batch system
+18:19:13 Sep 07 2026     job 10 <sdevice> started on host 'cdsl31.cdsl.iitbbs.ac.in': "sdevice --max_threads 4  pp10_des.cmd"
+18:19:15 Sep 07 2026 --- job 10 <sdevice> exited abnormally: exit()
+18:19:18 Sep 07 2026 <kushagra> failed
+18:21:19 Sep 07 2026 <kushagra> submitted to the batch system
+18:21:20 Sep 07 2026     job 10 <sdevice> started on host 'cdsl31.cdsl.iitbbs.ac.in': "sdevice --max_threads 4  pp10_des.cmd"
+18:21:23 Sep 07 2026 --- job 10 <sdevice> exited abnormally: exit()
+18:21:25 Sep 07 2026 <kushagra> failed
+18:22:49 Sep 07 2026 <kushagra> submitted to the batch system
+18:22:50 Sep 07 2026     job 19 <sdevice> started on host 'cdsl31.cdsl.iitbbs.ac.in': "sdevice --max_threads 4  pp19_des.cmd"
+18:23:17 Sep 07 2026 +++ job 19 <sdevice> done: exit(0)
+18:23:19 Sep 07 2026 <kushagra> done (30 sec)
+18:25:18 Sep 07 2026 <kushagra> submitted to the batch system
+18:25:19 Sep 07 2026     job 1 <sde> started on host 'cdsl31.cdsl.iitbbs.ac.in': "sde -e -l n1_dvs.cmd"
+18:25:22 Sep 07 2026 +++ job 1 <sde> done: exit(0)
+18:25:26 Sep 07 2026 <kushagra> done (8 sec)
+18:25:46 Sep 07 2026 <kushagra> submitted to the batch system
+18:25:47 Sep 07 2026     job 2 <sdevice> started on host 'cdsl31.cdsl.iitbbs.ac.in': "sdevice --max_threads 4  pp2_des.cmd"
+18:25:50 Sep 07 2026 --- job 2 <sdevice> exited abnormally: exit()
+18:25:52 Sep 07 2026 <kushagra> failed
+18:26:04 Sep 07 2026 <kushagra> submitted to the batch system
+18:26:05 Sep 07 2026     job 2 <sdevice> started on host 'cdsl31.cdsl.iitbbs.ac.in': "sdevice --max_threads 4  pp2_des.cmd"
+18:26:08 Sep 07 2026 --- job 2 <sdevice> exited abnormally: exit()
+18:26:10 Sep 07 2026 <kushagra> failed
+18:26:42 Sep 07 2026 <kushagra> submitted to the batch system
+18:26:43 Sep 07 2026     job 2 <sdevice> started on host 'cdsl31.cdsl.iitbbs.ac.in': "sdevice --max_threads 4  pp2_des.cmd"
+18:27:17 Sep 07 2026 +++ job 2 <sdevice> done: exit(0)
+18:27:19 Sep 07 2026 <kushagra> done (37 sec)
+18:29:28 Sep 07 2026 <kushagra> submitted to the batch system
+18:29:29 Sep 07 2026     job 2 <sdevice> started on host 'cdsl31.cdsl.iitbbs.ac.in': "sdevice --max_threads 4  pp2_des.cmd"
+18:30:21 Sep 07 2026 +++ job 2 <sdevice> done: exit(0)
+18:30:23 Sep 07 2026 <kushagra> done (55 sec)
+18:32:03 Sep 07 2026 <kushagra> submitted to the batch system
+18:32:04 Sep 07 2026     job 19 <sdevice> started on host 'cdsl31.cdsl.iitbbs.ac.in': "sdevice --max_threads 4  pp19_des.cmd"
+18:32:32 Sep 07 2026 +++ job 19 <sdevice> done: exit(0)
+18:32:34 Sep 07 2026 <kushagra> done (31 sec)
+18:38:51 Sep 07 2026 <kushagra> submitted to the batch system
+18:38:52 Sep 07 2026     job 2 <sdevice> started on host 'cdsl31.cdsl.iitbbs.ac.in': "sdevice --max_threads 4  pp2_des.cmd"
+18:38:55 Sep 07 2026 --- job 2 <sdevice> exited abnormally: exit()
+18:38:57 Sep 07 2026 <kushagra> failed
+18:39:28 Sep 07 2026 <kushagra> submitted to the batch system
+18:39:29 Sep 07 2026     job 2 <sdevice> started on host 'cdsl31.cdsl.iitbbs.ac.in': "sdevice --max_threads 4  pp2_des.cmd"
+18:40:21 Sep 07 2026 +++ job 2 <sdevice> done: exit(0)
+18:40:23 Sep 07 2026 <kushagra> done (55 sec)
+18:42:05 Sep 07 2026 <kushagra> submitted to the batch system
+18:42:06 Sep 07 2026     job 2 <sdevice> started on host 'cdsl31.cdsl.iitbbs.ac.in': "sdevice --max_threads 4  pp2_des.cmd"
+18:42:41 Sep 07 2026 +++ job 2 <sdevice> done: exit(0)
+18:42:43 Sep 07 2026 <kushagra> done (38 sec)
+18:46:30 Sep 07 2026 <kushagra> submitted to the batch system
+18:46:32 Sep 07 2026     job 19 <sdevice> started on host 'cdsl31.cdsl.iitbbs.ac.in': "sdevice --max_threads 4  pp19_des.cmd"
+18:47:00 Sep 07 2026 +++ job 19 <sdevice> done: exit(0)
+18:47:02 Sep 07 2026 <kushagra> done (32 sec)
+18:49:25 Sep 07 2026 <kushagra> submitted to the batch system
+18:49:26 Sep 07 2026     job 2 <sdevice> started on host 'cdsl31.cdsl.iitbbs.ac.in': "sdevice --max_threads 4  pp2_des.cmd"
+18:50:21 Sep 07 2026 +++ job 2 <sdevice> done: exit(0)
+18:50:23 Sep 07 2026 <kushagra> done (58 sec)
+18:55:15 Sep 07 2026 <kushagra> submitted to the batch system
+18:55:17 Sep 07 2026     job 19 <sdevice> started on host 'cdsl31.cdsl.iitbbs.ac.in': "sdevice --max_threads 4  pp19_des.cmd"
+18:55:44 Sep 07 2026 +++ job 19 <sdevice> done: exit(0)
+18:55:47 Sep 07 2026 <kushagra> done (32 sec)
+18:59:45 Sep 07 2026 <kushagra> submitted to the batch system
+18:59:46 Sep 07 2026     job 1 <sde> started on host 'cdsl31.cdsl.iitbbs.ac.in': "sde -e -l n1_dvs.cmd"
+18:59:51 Sep 07 2026 +++ job 1 <sde> done: exit(0)
+18:59:53 Sep 07 2026 <kushagra> done (8 sec)
+19:00:12 Sep 07 2026 <kushagra> submitted to the batch system
+19:00:13 Sep 07 2026     job 19 <sdevice> started on host 'cdsl31.cdsl.iitbbs.ac.in': "sdevice --max_threads 4  pp19_des.cmd"
+19:00:41 Sep 07 2026 +++ job 19 <sdevice> done: exit(0)
+19:00:43 Sep 07 2026 <kushagra> done (31 sec)
+19:02:08 Sep 07 2026 <kushagra> submitted to the batch system
+19:02:09 Sep 07 2026     job 2 <sdevice> started on host 'cdsl31.cdsl.iitbbs.ac.in': "sdevice --max_threads 4  pp2_des.cmd"
+19:03:05 Sep 07 2026 +++ job 2 <sdevice> done: exit(0)
+19:03:07 Sep 07 2026 <kushagra> done (59 sec)
